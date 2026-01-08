@@ -1,28 +1,148 @@
-# Welcome to the Integrating With HubSpot I: Foundations Practicum
+# Muskan Fatima - Integrating With HubSpot I Practicum
 
-This repository is for the Integrating With HubSpot I: Foundations course. This practicum is one of two requirements for receiving your Integrating With HubSpot I: Foundations certification. You must also take the exam and receive a passing grade (at least 75%).
+## Overview
 
-To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
+This is my HubSpot Integrating With HubSpot I Practicum project.  
+It is a Node.js application that demonstrates how to:
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/l/objects/${custom-obj-number}/views/all/list
+- Fetch records from HubSpot using the **HubSpot API**  
+- Display HubSpot CRM data in a table using **Pug templates**  
+- Create new records in HubSpot via an HTML form  
+- Use environment variables to safely store a **Private App Access Token**  
 
-___
-## Tips:
-- Commit to your repository often. Even if you make small tweaks to your code, it’s best to be committing to your repository frequently.
-- The subject of the custom object is up to you. Feel free to get creative!
-- Please create a test account and include your private app access token in your repo.
-- Ensure you re-merge any working branches into the main branch.
-- DO NOT ADD YOUR PRIVATE APP TOKEN TO YOUR REPOSITORY. 
+The app uses the following technologies:
 
-## Pre-requisites:
-- Using [Node](https://nodejs.org/en/download) and node packages
-- Using [Express](https://expressjs.com/en/starter/installing.html)
-- Using [Axios](https://axios-http.com/docs/intro)
-- Using [Pug templating system](https://pugjs.org/api/getting-started.html)
-- Using the command line
-- Using [Git and GitHub](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+- **Node.js**  
+- **Express.js**  
+- **Axios** for API calls  
+- **Pug** templating engine  
+- **dotenv** for environment variable management  
 
-## Requirements
-- All work must be your own. During the grading process we will check the revision history. Submissions that do not meet this requirement will not be considered.
-- You must have at least two new routes in your index.js file and one new pug template for the homepage.
-- You must create a developer test account and link to it in your README.md file. Submissions that do not meet this requirement will not be considered.
+---
+
+## Features
+
+1. **Homepage (`/`)**  
+   - Displays a table of all contacts in the HubSpot test account  
+   - Shows contact properties such as First Name, Last Name, and Email  
+   - Link to add new contacts via a form
+
+2. **Form Page (`/update-cobj`)**  
+   - Allows users to create new contacts in HubSpot  
+   - Fields: First Name, Last Name, Email  
+   - Submitting the form creates the record in HubSpot and redirects to the homepage
+
+3. **Environment Variables**  
+   - The HubSpot private app token is stored in a `.env` file:  
+
+     ```env
+     PRIVATE_APP_ACCESS=your_private_app_token_here
+     ```
+
+---
+
+## HubSpot List View
+
+You can view all contacts created via this app in the HubSpot test account here:
+
+[View Contacts List](https://app.hubspot.com/contacts/<your-test-account-id>/objects/contacts/views/all/list)
+
+> Replace `<your-test-account-id>` with your HubSpot test account ID.
+
+---
+
+## Project Structure
+
+# Muskan Fatima - Integrating With HubSpot I Practicum
+
+## Overview
+
+This is my HubSpot Integrating With HubSpot I Practicum project.  
+It is a Node.js application that demonstrates how to:
+
+- Fetch records from HubSpot using the **HubSpot API**  
+- Display HubSpot CRM data in a table using **Pug templates**  
+- Create new records in HubSpot via an HTML form  
+- Use environment variables to safely store a **Private App Access Token**  
+
+The app uses the following technologies:
+
+- **Node.js**  
+- **Express.js**  
+- **Axios** for API calls  
+- **Pug** templating engine  
+- **dotenv** for environment variable management  
+
+---
+
+## Features
+
+1. **Homepage (`/`)**  
+   - Displays a table of all contacts in the HubSpot test account  
+   - Shows contact properties such as First Name, Last Name, and Email  
+   - Link to add new contacts via a form
+
+2. **Form Page (`/update-cobj`)**  
+   - Allows users to create new contacts in HubSpot  
+   - Fields: First Name, Last Name, Email  
+   - Submitting the form creates the record in HubSpot and redirects to the homepage
+
+3. **Environment Variables**  
+   - The HubSpot private app token is stored in a `.env` file:  
+
+     ```env
+     PRIVATE_APP_ACCESS=your_private_app_token_here
+     ```
+
+---
+
+## HubSpot List View
+
+You can view all contacts created via this app in the HubSpot test account here:
+
+[View Contacts List](https://app.hubspot.com/contacts/<your-test-account-id>/objects/contacts/views/all/list)
+
+> Replace `<your-test-account-id>` with your HubSpot test account ID.
+
+---
+
+## Project Structure
+muskan-fatima-iwh-i-practicum/
+├── public/
+│ └── css/
+│ └── style.css
+├── views/
+│ ├── homepage.pug
+│ └── updates.pug
+├── .gitignore
+├── .env # NOT included in the repo
+├── index.js
+├── package.json
+└── README.md
+
+## How to Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/MuskanFatimaa/muskan-fatima-iwh-i-practicum.git
+Install dependencies:
+
+bash
+Copy code
+npm install
+Add your .env file in the project root:
+
+env
+Copy code
+PRIVATE_APP_ACCESS=your_private_app_token_here
+Start the server:
+
+bash
+Copy code
+node index.js
+Open your browser:
+
+arduino
+Copy code
+http://localhost:3000/

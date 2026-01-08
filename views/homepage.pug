@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    title My Contacts
+  body
+    h1 My Contacts
+    a(href="/update-cobj") Add to this table
+    table(border="1" cellpadding="5")
+      tr
+        th First Name
+        th Last Name
+        th Email
+      each contact in contacts
+        tr
+          td= contact.properties.firstname || '-'
+          td= contact.properties.lastname || '-'
+          td= contact.properties.email || '-'
